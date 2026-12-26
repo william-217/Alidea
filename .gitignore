@@ -1,0 +1,11 @@
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+.idea/
+google-services.json
+GoogleService-Info.plist
+firebase_options.dart
+.env
