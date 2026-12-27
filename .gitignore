@@ -1,10 +1,34 @@
+# Flutter / Dart
 .dart_tool/
 .packages
+.pub-cache/
+.pub/
 build/
+coverage/
 .flutter-plugins
 .flutter-plugins-dependencies
 *.iml
+*.log
+.DS_Store
+
+# Android
+android/.gradle/
+android/local.properties
+android/key.properties
+android/**/GeneratedPluginRegistrant.*
+*.jks
+*.keystore
+
+# iOS
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+
+# IDE
 .idea/
+
+# Secrets and per-developer Firebase files (each person runs `flutterfire configure`)
 google-services.json
 GoogleService-Info.plist
 firebase_options.dart

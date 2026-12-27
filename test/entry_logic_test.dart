@@ -1,6 +1,6 @@
-import 'package:euvi_tracker/core/formats.dart';
-import 'package:euvi_tracker/models/entry.dart';
-import 'package:euvi_tracker/models/entry_logic.dart';
+import 'package:alidea/core/formats.dart';
+import 'package:alidea/models/entry.dart';
+import 'package:alidea/models/entry_logic.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 Entry make({

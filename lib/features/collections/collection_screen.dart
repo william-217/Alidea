@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../core/theme.dart';
 import '../../models/entry.dart';
@@ -78,8 +78,7 @@ class CollectionScreen extends ConsumerWidget {
               padding: const EdgeInsets.fromLTRB(16, 8, 16, 16),
               buildDefaultDragHandles: false,
               itemCount: items.length,
-              onReorder: (oldIndex, newIndex) {
-                if (newIndex > oldIndex) newIndex -= 1;
+              onReorderItem: (oldIndex, newIndex) {
                 final ids = [for (final e in items) e.id];
                 ids.insert(newIndex, ids.removeAt(oldIndex));
                 save(ids);

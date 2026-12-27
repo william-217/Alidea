@@ -16,7 +16,7 @@ for p, src in files.items():
     imports = set()
     for m in re.finditer(r"^import '([^']+)'", src, re.M):
         path = m.group(1)
-        if path.startswith('package:euvi_tracker/'): imports.add(os.path.normpath('lib/' + path[len('package:euvi_tracker/'):]))
+        if path.startswith('package:alidea/'): imports.add(os.path.normpath('lib/' + path[len('package:alidea/'):]))
         elif not path.startswith(('package:', 'dart:')): imports.add(os.path.normpath(os.path.join(os.path.dirname(p), path)))
     body = re.sub(r"^import .*$", '', src, flags=re.M)
     for n, where in defs.items():

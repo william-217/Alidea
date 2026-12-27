@@ -1,6 +1,6 @@
-import 'package:euvi_tracker/core/formats.dart';
-import 'package:euvi_tracker/models/catalog_item.dart';
-import 'package:euvi_tracker/services/catalog/catalog_service.dart';
+import 'package:alidea/core/formats.dart';
+import 'package:alidea/models/catalog_item.dart';
+import 'package:alidea/services/catalog/catalog_service.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 CatalogItem item(String source, String id) =>

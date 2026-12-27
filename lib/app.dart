@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'core/theme.dart';
 import 'features/collections/collections_screen.dart';
@@ -17,7 +17,7 @@ class EuviApp extends ConsumerWidget {
     final profile = ref.watch(profileProvider).valueOrNull;
     final palette = paletteById(profile?.palette);
     return MaterialApp(
-      title: 'EUVI Tracker',
+      title: 'Alidea',
       debugShowCheckedModeBanner: false,
       theme: AppTheme.build(palette, Brightness.light),
       darkTheme: AppTheme.build(palette, Brightness.dark, pureBlack: profile?.pureBlack ?? false),

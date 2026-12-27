@@ -1,4 +1,4 @@
-# EUVI Tracker
+# Alidea
 
 One app to track books, comics, films, series, animation and games.
 Flutter + Firebase (Auth and Cloud Firestore). Titles come from public catalogues.
@@ -22,7 +22,7 @@ Tapping a cover opens the detail screen (progress card, rating card, status, des
 
 ### Appearance
 
-Settings, Appearance: **System / Light / Dark**, eight colour palettes (EUVI Blue, Lavender, Green Apple,
+Settings, Appearance: **System / Light / Dark**, eight colour palettes (Alidea Blue, Lavender, Green Apple,
 Teal & Turquoise, Tidal Wave, Midnight Dusk, Sunset, Yin & Yang) shown as small phone previews, and a
 **Pure black dark mode** switch. The choice is saved in the user's profile, so it follows the account.
 To add a palette, add one line to `appPalettes` in `lib/core/theme.dart`. No screen hard-codes a colour:
@@ -49,8 +49,7 @@ Not built (shown as "Coming soon"): import and sync, notifications, community, l
 1. **Install Flutter** (3.22 or newer) and run `flutter doctor`.
 2. **Create the platform folders** (they are not in this zip):
    ```
-   cd euvi_tracker
-   flutter create . --platforms=android,ios,web --project-name euvi_tracker
+   flutter create . --platforms=android,web --project-name alidea --org com.alidea
    ```
    This keeps `lib/` and `pubspec.yaml` and adds `android/`, `ios/` and `web/`.
 3. **Create a Firebase project** at console.firebase.google.com, then:

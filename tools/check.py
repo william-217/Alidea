@@ -48,8 +48,8 @@ for f in files:
         print(f'{f}: unclosed {st[-1][0]} from line {st[-1][1]}'); bad += 1
     for m in re.finditer(r"^import '([^']+)'", src, re.M):
         path = m.group(1)
-        if path.startswith('package:euvi_tracker/'):
-            t = os.path.join('lib', path[len('package:euvi_tracker/'):])
+        if path.startswith('package:alidea/'):
+            t = os.path.join('lib', path[len('package:alidea/'):])
         elif path.startswith('package:') or path.startswith('dart:'):
             continue
         else:

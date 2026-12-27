@@ -55,7 +55,7 @@ class UserProfile {
     this.ratingsVisible = true,
     this.privateReviewsDefault = true,
     this.themeMode = 'system',
-    this.palette = 'euvi',
+    this.palette = 'alidea',
     this.pureBlack = false,
   });
   final String displayName;
@@ -78,7 +78,7 @@ class UserProfile {
       ratingsVisible: (m['ratingsVisible'] as bool?) ?? true,
       privateReviewsDefault: (m['privateReviewsDefault'] as bool?) ?? true,
       themeMode: (m['themeMode'] as String?) ?? 'system',
-      palette: (m['palette'] as String?) ?? 'euvi',
+      palette: (m['palette'] as String?) ?? 'alidea',
       pureBlack: (m['pureBlack'] as bool?) ?? false,
     );
   }

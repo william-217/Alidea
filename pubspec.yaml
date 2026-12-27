@@ -1,4 +1,4 @@
-name: euvi_tracker
+name: alidea
 description: Track everything you read, watch and play in one place.
 publish_to: "none"
 version: 1.0.0+1
@@ -15,6 +15,7 @@ dependencies:
   cloud_firestore: ^5.4.4
   flutter_riverpod: ^2.5.1
   http: ^1.2.2
+  material_ui: ^1.10.0
 
 dev_dependencies:
   flutter_test:

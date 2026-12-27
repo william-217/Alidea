@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../core/formats.dart';
 import '../../core/theme.dart';
@@ -169,10 +169,9 @@ class _PlanToStart extends ConsumerWidget {
       padding: const EdgeInsets.fromLTRB(16, 0, 16, 16),
       buildDefaultDragHandles: false,
       itemCount: shown.length,
-      onReorder: (oldIndex, newIndex) async {
+      onReorderItem: (oldIndex, newIndex) async {
         final uid = ref.read(uidProvider);
         if (uid == null) return;
-        if (newIndex > oldIndex) newIndex -= 1;
         final moved = [...shown];
         moved.insert(newIndex, moved.removeAt(oldIndex));
         try {

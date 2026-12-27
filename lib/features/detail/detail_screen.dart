@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../core/dates.dart';
 import '../../core/formats.dart';
@@ -214,7 +214,7 @@ class _InLibrary extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final e = entry;
-    final now = DateTime.now;
+    const now = DateTime.now;
     final isFilm = e.format == MediaFormat.film;
 
     return Column(

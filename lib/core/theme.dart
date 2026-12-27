@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A selectable colour palette. The whole colour scheme (light, dark and pure
 /// black) is generated from [seed].
@@ -12,10 +12,10 @@ class AppPalette {
   final bool monochrome;
 }
 
-const defaultPaletteId = 'euvi';
+const defaultPaletteId = 'alidea';
 
 const appPalettes = <AppPalette>[
-  AppPalette('euvi', 'EUVI Blue', Color(0xFF3B5BDB)),
+  AppPalette('alidea', 'Alidea Blue', Color(0xFF3B5BDB)),
   AppPalette('lavender', 'Lavender', Color(0xFF9B6BFF)),
   AppPalette('green', 'Green Apple', Color(0xFF4CB86A)),
   AppPalette('teal', 'Teal & Turquoise', Color(0xFF14B8A6)),

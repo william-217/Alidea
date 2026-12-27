@@ -1,6 +1,6 @@
-import 'package:euvi_tracker/core/formats.dart';
-import 'package:euvi_tracker/features/stats/stats_calc.dart';
-import 'package:euvi_tracker/models/entry.dart';
+import 'package:alidea/core/formats.dart';
+import 'package:alidea/features/stats/stats_calc.dart';
+import 'package:alidea/models/entry.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 Entry done(String id, DateTime when, {MediaFormat format = MediaFormat.film, int rating = 0, double hours = 2}) {

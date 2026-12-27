@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// The six media formats tracked by the app.
 enum MediaFormat { book, comic, film, series, animation, game }
