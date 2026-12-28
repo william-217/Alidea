@@ -11,6 +11,12 @@ class RawgProvider implements CatalogProvider {
   String get name => 'Games';
 
   @override
+  String get source => 'rawg';
+
+  @override
+  bool get isFallback => false;
+
+  @override
   Set<MediaFormat> get formats => {MediaFormat.game};
 
   @override

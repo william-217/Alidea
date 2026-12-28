@@ -11,6 +11,12 @@ class OpenLibraryProvider implements CatalogProvider {
   String get name => 'Books';
 
   @override
+  String get source => 'openlibrary';
+
+  @override
+  bool get isFallback => false;
+
+  @override
   Set<MediaFormat> get formats => {MediaFormat.book};
 
   @override

@@ -324,6 +324,6 @@ const _policy = 'What we store: the titles in your library, your progress, ratin
     'your title requests and the settings on this screen. If you create an account we also store your e-mail address.\n\n'
     'Why: to show your library on all your devices and to calculate your statistics.\n\n'
     'Who can see it: only you. Reviews are private unless you choose to share them. Searches for titles are sent to '
-    'TMDB, RAWG, Open Library and AniList, without your name or account.\n\n'
+    'OMDb, TVmaze, RAWG, Open Library and AniList (and TMDB if enabled), without your name or account.\n\n'
     'Your rights: you can export all your data and delete your account and data at any time from this screen.\n\n'
     'This is a course prototype. Replace this text with your real policy before publishing.';

@@ -66,12 +66,14 @@ Not built (shown as "Coming soon"): import and sync, notifications, community, l
    firebase deploy --only firestore:rules
    ```
 5. **Get the free API keys**
-   - Films, series and animation: TMDB, themoviedb.org/settings/api (API key v3)
+   - Films and series: OMDb, omdbapi.com/apikey.aspx (free, e-mail only, 1,000 requests a day)
    - Games: RAWG, rawg.io/apidocs
-   - Books (Open Library) and comics (AniList) need no key.
+   - Books (Open Library), comics and anime (AniList) and series episode counts (TVmaze) need no key.
+   - Optional: TMDB, themoviedb.org/settings/api. If `TMDB_API_KEY` is given it is used instead of OMDb
+     for films and series, and it adds "popular right now" lists and western animation.
    Run with:
    ```
-   flutter run --dart-define=TMDB_API_KEY=xxxx --dart-define=RAWG_API_KEY=yyyy
+   flutter run --dart-define=OMDB_API_KEY=xxxx --dart-define=RAWG_API_KEY=yyyy
    ```
    Without a key the app still runs; Discover says which source is missing.
 6. **Check the code**
@@ -84,7 +86,11 @@ Not built (shown as "Coming soon"): import and sync, notifications, community, l
 ## About IMDb
 
 IMDb has no free public API (the official one is a paid AWS Data Exchange product). The app uses
-**TMDB**, which covers the same films and series, and stores each title's `imdbId` when TMDB has it.
+**OMDb** (searchable by title, always gives the IMDb id) or, with a key, **TMDB**. Every film and
+series is stored with its `imdbId`. OMDb has no trending list, so on the Films and Series tabs
+Discover shows results only after a search. Series episode counts come from TVmaze through the
+IMDb id; films and series whose genre is Animation are moved to the Animation format when opened.
+Anime comes from AniList.
 All sources sit behind `CatalogProvider` (`lib/services/catalog/`), so another source can be added
 or swapped by writing one class and listing it in `CatalogService`.
 
@@ -94,8 +100,8 @@ or swapped by writing one class and listing it in `CatalogService`.
   prototype. For a real release, call the catalogues through a Cloud Function and keep the keys there.
 - Never commit `google-services.json`, `GoogleService-Info.plist` or `firebase_options.dart` with real
   keys if the repository is public (they are in `.gitignore`).
-- TMDB asks for attribution: add "This product uses the TMDB API but is not endorsed or certified by TMDB."
-  before publishing. RAWG asks for a link back to rawg.io.
+- Attribution before publishing: OMDb, TVmaze (CC BY-SA, tvmaze.com), AniList and RAWG (link to rawg.io).
+  If you use TMDB: "This product uses the TMDB API but is not endorsed or certified by TMDB."
 
 ## Data model (Firestore)
 
@@ -113,7 +119,7 @@ requests/{id}                  uid, format, title, year, sourceLink, status, cre
 ```
 lib/core/       formats, theme, dates, config (API keys)
 lib/models/     entry, catalog_item, misc, entry_logic (pure functions, tested)
-lib/services/   firestore_repo, auth_service, catalog/* (TMDB, RAWG, Open Library, AniList)
+lib/services/   firestore_repo, auth_service, catalog/* (OMDb, TMDB, RAWG, Open Library, AniList)
 lib/features/   library, lists, detail, discover, stats (stats_calc is pure and tested), settings, auth, widgets
 test/           entry_logic, stats_calc, catalog, theme
 ```

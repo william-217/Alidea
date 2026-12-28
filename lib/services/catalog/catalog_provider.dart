@@ -15,7 +15,13 @@ class CatalogException implements Exception {
 abstract class CatalogProvider {
   /// Name shown to the user if this source fails, e.g. "Games".
   String get name;
+
+  /// The `source` stored on every item and entry from this provider (e.g. "tmdb").
+  String get source;
   Set<MediaFormat> get formats;
+
+  /// A fallback is skipped when another configured provider covers the same formats.
+  bool get isFallback => false;
 
   /// False when the API key was not given at build time.
   bool get configured;

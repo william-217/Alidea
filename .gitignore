@@ -33,3 +33,5 @@ google-services.json
 GoogleService-Info.plist
 firebase_options.dart
 .env
+
+lib/core/secrets.dart

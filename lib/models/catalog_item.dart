@@ -51,6 +51,7 @@ class CatalogItem {
   }
 
   CatalogItem copyWith({
+    MediaFormat? format,
     String? description,
     int? total,
     double? hours,
@@ -63,7 +64,7 @@ class CatalogItem {
     return CatalogItem(
       source: source,
       externalId: externalId,
-      format: format,
+      format: format ?? this.format,
       title: title,
       year: year,
       coverUrl: coverUrl,

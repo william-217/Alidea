@@ -13,6 +13,12 @@ class TmdbProvider implements CatalogProvider {
   String get name => 'Films and series';
 
   @override
+  String get source => 'tmdb';
+
+  @override
+  bool get isFallback => false;
+
+  @override
   Set<MediaFormat> get formats => {MediaFormat.film, MediaFormat.series, MediaFormat.animation};
 
   @override
